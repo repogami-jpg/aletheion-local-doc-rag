@@ -4,8 +4,8 @@
 
 [English README](README.en.md)
 
-## デモ（スクリーンショット / GIF 差し替え枠）
-`![Demo](docs/demo.gif)`
+## デモ
+![Demo](docs/demo.gif)
 
 ## 特徴
 - テキスト / Markdown ファイルを読み込んで知識ベースへ登録

@@ -5,7 +5,7 @@
 [日本語 README](README.md)
 
 ## Demo
-`![Demo](docs/demo.gif)`
+![Demo](docs/demo.gif)
 
 ## Features
 - Import `.txt` / `.md` files into a local SQLite knowledge base
