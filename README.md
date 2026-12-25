@@ -12,7 +12,7 @@
 
 <br/>
 
-![Demo](docs/demo_v2.gif)
+![Demo](docs/real_demo.gif)
 
 </div>
 
